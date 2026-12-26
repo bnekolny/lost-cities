@@ -1,0 +1,27 @@
+.card {
+  display: grid;
+  place-items: center;
+  height: 2.875rem;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  background: var(--cell);
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.card[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--card);
+  color: var(--on-card);
+  font-weight: 800;
+}
+
+.card:disabled {
+  border: 1px dashed var(--line);
+  background: transparent;
+  color: var(--ink-muted);
+  opacity: 0.6;
+  text-decoration: line-through;
+}

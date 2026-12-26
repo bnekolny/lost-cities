@@ -1,0 +1,26 @@
+.group {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.label {
+  margin-right: 0.25rem;
+  color: var(--ink-muted);
+  font-size: 0.875rem;
+}
+
+.tab {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: transparent;
+  font-weight: 600;
+}
+
+.tab[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}

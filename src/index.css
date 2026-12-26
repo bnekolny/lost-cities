@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+
+  --ground: light-dark(#edf1ef, #14201f);
+  --surface: light-dark(#fbfcfb, #1d2c2a);
+  --cell: light-dark(#e3e9e6, #2a3b39);
+  --line: light-dark(#c3ceca, #3c504d);
+  --ink: light-dark(#14312f, #ecf2f0);
+  --ink-muted: light-dark(#4d6562, #a3b7b3);
+  --accent: light-dark(#17423f, #d5e6e2);
+  --on-accent: light-dark(#ffffff, #14201f);
+  --negative: light-dark(#b3261e, #ff9d92);
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--ground);
+  -webkit-text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
