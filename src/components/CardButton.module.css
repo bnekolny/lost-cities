@@ -1,0 +1,38 @@
+.card {
+  display: grid;
+  place-items: center;
+  height: 3rem;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 0.22);
+  border-radius: 0.4375rem;
+  background: rgb(255 255 255 / 0.1);
+  color: #ffffff;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  transition: transform 120ms ease-out;
+}
+
+.card[aria-pressed='true'] {
+  border: 2px solid var(--paper);
+  background: var(--paper);
+  color: var(--near);
+  font-weight: 900;
+  box-shadow:
+    inset 0 0 0 2px var(--sky),
+    0 0.25rem 0.5rem rgb(0 0 0 / 0.4);
+  transform: translateY(-2px);
+}
+
+.card:disabled {
+  border-style: dashed;
+  background: transparent;
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}

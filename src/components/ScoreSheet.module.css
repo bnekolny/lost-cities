@@ -1,0 +1,70 @@
+.sheet {
+  padding: 1rem;
+  border-radius: 0.875rem;
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
+.heading {
+  margin: 0 0 0.5rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 0.5rem 0.25rem;
+  text-align: right;
+}
+
+.table th:first-child {
+  width: 5.5rem;
+  font-weight: 400;
+  text-align: left;
+}
+
+.table tbody tr {
+  border-top: 1px solid var(--paper-line);
+}
+
+.table tfoot tr {
+  border-top: 2px solid var(--paper-ink);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.table tfoot th:first-child {
+  font-weight: 700;
+}
+
+/* A 16px font stops iOS from zooming in when the field is focused. */
+.nameInput {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--paper-line);
+  border-radius: 0.5rem;
+  background: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.nameInput::placeholder {
+  color: var(--paper-muted);
+  opacity: 1;
+}
+
+.standings {
+  margin: 0.5rem 0 0;
+  padding-left: 0.25rem;
+  font-weight: 600;
+}
