@@ -31,7 +31,7 @@ export function App() {
   return (
     <div className={styles.app}>
       <header className={styles.header}>
-        <h1 className={styles.title}>Expedition Scorer</h1>
+        <h1 className={styles.title}>Lost Cities Scorer</h1>
         <RoundTabs
           activeRound={activeRound}
           onSelect={(selected) => dispatch({ type: 'roundSelected', round: selected })}

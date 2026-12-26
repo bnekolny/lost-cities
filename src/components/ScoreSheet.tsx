@@ -18,7 +18,7 @@ function describeStandings(game: Game): string {
 
 export function ScoreSheet({ game, onRename }: ScoreSheetProps) {
   return (
-    <section aria-labelledby="score-sheet-heading">
+    <section className={styles.sheet} aria-labelledby="score-sheet-heading">
       <h2 id="score-sheet-heading" className={styles.heading}>
         Score sheet
       </h2>

@@ -1,15 +1,17 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
 
-  --ground: light-dark(#edf1ef, #14201f);
-  --surface: light-dark(#fbfcfb, #1d2c2a);
-  --cell: light-dark(#e3e9e6, #2a3b39);
-  --line: light-dark(#c3ceca, #3c504d);
-  --ink: light-dark(#14312f, #ecf2f0);
-  --ink-muted: light-dark(#4d6562, #a3b7b3);
-  --accent: light-dark(#17423f, #d5e6e2);
-  --on-accent: light-dark(#ffffff, #14201f);
-  --negative: light-dark(#b3261e, #ff9d92);
+  --ground: #10262b;
+  --line: #3b575c;
+  --ink: #f1f5f3;
+  --ink-muted: #a9bfc1;
+  --gold: #f0c05a;
+  --on-gold: #2a1c00;
+  --paper: #fffaf0;
+  --paper-ink: #23303a;
+  --paper-muted: #5d6a72;
+  --paper-line: #d6d2c6;
+  --display: 'Cinzel Variable', Georgia, serif;
 
   font-family: system-ui, sans-serif;
   line-height: 1.45;
@@ -45,7 +47,7 @@ button:disabled {
 }
 
 :focus-visible {
-  outline: 3px solid var(--ink);
+  outline: 3px solid var(--gold);
   outline-offset: 2px;
 }
 

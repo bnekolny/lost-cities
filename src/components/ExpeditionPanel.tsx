@@ -9,6 +9,7 @@ import {
   type ExpeditionColor,
 } from '../game/types';
 import { CardButton } from './CardButton';
+import { ExpeditionScene } from './ExpeditionScene';
 import styles from './ExpeditionPanel.module.css';
 
 interface ExpeditionPanelProps {
@@ -45,18 +46,18 @@ export function ExpeditionPanel({
   return (
     <section className={styles.panel} data-color={color} aria-labelledby={headingId}>
       <header className={styles.header}>
-        <h2 id={headingId} className={styles.name}>
-          {color}
-        </h2>
-        <span className={styles.breakdown}>{describeScore(score)}</span>
-        <output
-          className={styles.score}
-          data-negative={score.total < 0}
-          aria-label={`${color} score`}
-        >
-          {formatScore(score.total)}
-        </output>
+        <ExpeditionScene color={color} />
+        <div className={styles.caption}>
+          <h2 id={headingId} className={styles.name}>
+            {color}
+          </h2>
+
+          <output className={styles.score} aria-label={`${color} score`}>
+            {formatScore(score.total)}
+          </output>
+        </div>
       </header>
+      <p className={styles.breakdown}>{describeScore(score)}</p>
 
       <div className={styles.cards}>
         {WAGER_SLOTS.map((slot) => {

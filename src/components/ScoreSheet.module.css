@@ -1,11 +1,19 @@
+.sheet {
+  padding: 1rem;
+  border-radius: 0.875rem;
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+
 .heading {
   margin: 0 0 0.5rem;
-  font-size: 1.125rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 800;
 }
 
 .table {
   width: 100%;
-  max-width: 36rem;
   border-collapse: collapse;
   table-layout: fixed;
   font-variant-numeric: tabular-nums;
@@ -24,11 +32,11 @@
 }
 
 .table tbody tr {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--paper-line);
 }
 
 .table tfoot tr {
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid var(--paper-ink);
   font-size: 1.125rem;
   font-weight: 700;
 }
@@ -42,19 +50,21 @@
   width: 100%;
   height: 2.75rem;
   padding: 0 0.5rem;
-  border: 1px solid var(--line);
+  border: 1px solid var(--paper-line);
   border-radius: 0.5rem;
-  background: var(--surface);
+  background: #ffffff;
   font-size: 1rem;
   font-weight: 600;
   text-align: right;
 }
 
 .nameInput::placeholder {
-  color: var(--ink-muted);
+  color: var(--paper-muted);
   opacity: 1;
 }
 
 .standings {
   margin: 0.5rem 0 0;
+  padding-left: 0.25rem;
+  font-weight: 600;
 }

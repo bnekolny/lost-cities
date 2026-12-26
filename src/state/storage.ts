@@ -7,7 +7,7 @@ import {
 } from '../game/types';
 import { INITIAL_STATE, type AppState } from './gameReducer';
 
-export const STORAGE_KEY = 'expedition-scorer:v1';
+export const STORAGE_KEY = 'lost-cities-scorer:v1';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null;

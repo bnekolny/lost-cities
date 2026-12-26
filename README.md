@@ -1,4 +1,4 @@
-# Expedition Scorer
+# Lost Cities Scorer
 
 A mobile-friendly, unofficial score keeper for the two-player card game Lost Cities. Tap
 the cards each player laid down and it adds up all three rounds.
@@ -50,4 +50,5 @@ Pushes to `main` are tested, built and published to GitHub Pages by
 
 This is a fan-made tool, not affiliated with or endorsed by the game's designer or
 publishers. Lost Cities is a trademark of its respective owner and is used here only to
-identify the game. No artwork or rulebook text from the game is included.
+identify the game. No artwork or rulebook text from the game is included; the landscapes
+are original drawings. The Cinzel typeface is used under the SIL Open Font License.

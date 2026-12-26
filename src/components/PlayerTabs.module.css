@@ -23,9 +23,9 @@
 }
 
 .tab[aria-pressed='true'] {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--on-gold);
 }
 
 .name {
@@ -45,8 +45,8 @@
 .total {
   grid-row: 1;
   grid-column: 2;
+  font-family: var(--display);
   font-size: 1.5rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
+  font-weight: 800;
   line-height: 1;
 }

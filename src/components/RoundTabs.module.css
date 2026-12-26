@@ -10,17 +10,25 @@
   font-size: 0.875rem;
 }
 
+@media (max-width: 26rem) {
+  .label {
+    display: none;
+  }
+}
+
 .tab {
   width: 2.75rem;
   height: 2.75rem;
   border: 1px solid var(--line);
   border-radius: 0.5rem;
   background: transparent;
-  font-weight: 600;
+  font-family: var(--display);
+  font-size: 1.125rem;
+  font-weight: 700;
 }
 
 .tab[aria-pressed='true'] {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: var(--on-accent);
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--on-gold);
 }

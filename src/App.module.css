@@ -14,14 +14,16 @@
 
 .title {
   margin: 0;
-  font-size: 1.125rem;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
+  color: var(--gold);
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.1;
 }
 
 .main {
   display: grid;
-  gap: 1.75rem;
+  gap: 1.5rem;
 }
 
 .expeditions {
